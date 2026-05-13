@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.example
+.venv_old/
+rag.db
+storage/
+chroma_db/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+
+# Claude Code
+.claude/
+*.md
